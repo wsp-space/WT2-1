@@ -257,7 +257,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "春加太.kicad_pro",
+    "filename": "WT2-1.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -425,18 +425,18 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "春加太.kicad_sch",
-        "name": "春加太",
+        "filename": "WT2-1.kicad_sch",
+        "name": "WT2-1",
         "uuid": "e3b2442f-1baf-4a4c-a248-db82a7ef2627"
       }
     ],
-    "used_designators": "#PWR1,#PWR9-33,C4-5,C8-10,J1-2,R1-2,U1-7,U12-13",
+    "used_designators": "#PWR1-141,C4-58,F1-3,IC1-4,J1-4,J7,R1-40,S1,U1-19,Y1-4",
     "variants": []
   },
   "sheets": [
     [
       "e3b2442f-1baf-4a4c-a248-db82a7ef2627",
-      "春加太"
+      "WT2-1"
     ]
   ],
   "text_variables": {},
